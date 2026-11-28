@@ -1,7 +1,7 @@
 pipeline {
     /* Конвейер выполняется на Windows Agent с меткой из методички */
     agent {
-        label 'windows-java21-agent'
+        label 'windows-java25-agent'
     }
 
     options {
